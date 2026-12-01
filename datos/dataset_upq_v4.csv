@@ -833,3 +833,179 @@ como inicio mi tramite de titulacion,titulacion
 ¿Cómo accedo al sistema donde se registran los aspirantes?,preregistro
 ¿La UPQ publica ofertas de empleo para sus egresados?,bolsa_trabajo
 ¿Puedo realizar un intercambio académico?,movilidad
+¿Qué apoyos económicos puede solicitar un estudiante de la UPQ?,becas
+¿La universidad tiene algún programa de becas?,becas
+"Estoy buscando una beca para continuar mis estudios, ¿dónde reviso opciones?",becas
+¿Qué pasos debo seguir para pedir una beca?,becas
+¿Dónde puedo consultar las becas disponibles este periodo?,becas
+¿Hay alguna beca para estudiantes con buen promedio?,becas
+¿Qué documentos suelen solicitar para tramitar una beca?,becas
+¿A qué área debo acudir para resolver dudas sobre una beca?,becas
+¿Cómo me entero de las fechas para solicitar apoyo económico?,becas
+¿Puedo renovar la beca si ya la recibí antes?,becas
+¿Dónde publican los resultados de la convocatoria de becas?,becas
+Necesito orientación sobre los apoyos económicos para alumnos.,becas
+¿La UPQ ofrece becas para estudiantes de nuevo ingreso?,becas
+¿Qué hago si tengo dudas sobre mi solicitud de beca?,becas
+¿Cómo verifico el estado de mi trámite de beca?,becas
+¿Cuándo puedo solicitar una beca escolar?,becas
+¿Hay apoyos para estudiantes que tienen dificultades económicas?,becas
+Quiero saber con quién puedo revisar los requisitos de una beca.,becas
+¿Dónde encuentro información oficial sobre las convocatorias de becas?,becas
+¿En qué fecha comienza el próximo cuatrimestre?,calendario_escolar
+¿Dónde reviso las fechas de inicio y fin de clases?,calendario_escolar
+¿La universidad ya publicó el calendario escolar vigente?,calendario_escolar
+¿Cuándo es el periodo de vacaciones para estudiantes?,calendario_escolar
+¿Qué días están marcados como suspensión de actividades?,calendario_escolar
+¿Cuándo se aplican los exámenes de este periodo?,calendario_escolar
+¿Dónde aparecen las fechas importantes del ciclo escolar?,calendario_escolar
+¿Cómo puedo saber cuándo regresamos después del receso?,calendario_escolar
+¿Cuándo terminan las actividades del cuatrimestre actual?,calendario_escolar
+¿En qué fecha inicia el próximo ciclo académico?,calendario_escolar
+¿El calendario indica los días festivos sin clases?,calendario_escolar
+¿Dónde consulto las fechas de evaluaciones y entregas?,calendario_escolar
+¿Cuándo será el receso escolar?,calendario_escolar
+¿Qué día comienzan las clases para el siguiente periodo?,calendario_escolar
+"Necesito revisar el calendario académico actualizado, ¿dónde está?",calendario_escolar
+¿Hay clases durante el día festivo?,calendario_escolar
+¿Cuándo concluye el periodo escolar?,calendario_escolar
+¿En qué fechas están programadas las vacaciones?,calendario_escolar
+¿Cómo consulto si mañana hay suspensión de clases?,calendario_escolar
+¿Dónde publican los cambios al calendario escolar?,calendario_escolar
+¿Dónde puedo consultar los costos escolares vigentes?,costos_pagos
+¿Cuáles son las cuotas que se pagan durante el cuatrimestre?,costos_pagos
+¿Qué opciones hay para pagar los servicios escolares?,costos_pagos
+¿En qué portal puedo generar una referencia de pago?,costos_pagos
+¿Cómo verifico si quedó registrado el pago de mi inscripción?,costos_pagos
+¿Puedo pagar mis cuotas escolares por internet?,costos_pagos
+¿Dónde descargo el recibo de un pago que ya hice?,costos_pagos
+¿Qué debo hacer si mi pago no aparece reflejado?,costos_pagos
+¿Cuándo vence el pago de reinscripción?,costos_pagos
+¿Dónde reviso cuánto debo pagar para continuar estudiando?,costos_pagos
+¿Cómo consulto el monto de la ficha para aspirantes?,costos_pagos
+¿A quién contacto si tengo un problema con un pago escolar?,costos_pagos
+¿Se puede pagar la inscripción en una sucursal bancaria?,costos_pagos
+¿Qué referencia necesito para realizar mi pago de colegiatura?,costos_pagos
+¿En qué sitio consulto los adeudos de la universidad?,costos_pagos
+¿Dónde puedo conocer las cuotas del proceso de admisión?,costos_pagos
+¿Cómo obtengo el comprobante después de pagar?,costos_pagos
+¿Qué hago si me cobraron pero no recibí confirmación?,costos_pagos
+¿Hay un calendario con las fechas límite de pago?,costos_pagos
+¿La universidad publica los costos de cada trámite?,costos_pagos
+"Eso es todo por ahora, gracias.",despedida
+"Gracias, con eso termino.",despedida
+"Listo, ya me puedo ir.",despedida
+"Ya quedó, me despido.",despedida
+"Hasta la próxima, gracias.",despedida
+Por ahora no necesito nada más.,despedida
+"Te agradezco el apoyo, hasta luego.",despedida
+"Me voy, que tengas buen día.",despedida
+"Con esto cierro la consulta, gracias.",despedida
+"Bueno, eso era lo que quería saber. Adiós.",despedida
+"Gracias por atenderme, hasta otra.",despedida
+Ya terminé mi consulta.,despedida
+Nos hablamos en otra ocasión.,despedida
+"Eso era todo lo que necesitaba, gracias.",despedida
+"Me retiro, que estés bien.",despedida
+Hasta la próxima consulta.,despedida
+"Gracias, ya puedo continuar.",despedida
+"No tengo más preguntas por ahora, hasta luego.",despedida
+"Me despido, gracias por la orientación.",despedida
+"Listo, muchas gracias y hasta pronto.",despedida
+¿Cómo puedo sumarme a la comunidad de egresados de la UPQ?,egresados
+¿Existe un portal para quienes ya terminaron una carrera?,egresados
+¿Dónde actualizo mi correo y teléfono como egresado?,egresados
+¿Qué actividades organiza la universidad para sus exalumnos?,egresados
+¿Cómo puedo ponerme en contacto con el área de seguimiento de egresados?,egresados
+¿La UPQ ofrece servicios para quienes ya se graduaron?,egresados
+¿Dónde puedo registrar mi trayectoria laboral después de egresar?,egresados
+¿Cómo recupero el acceso al portal de egresados?,egresados
+¿Puedo participar en eventos aunque ya no sea estudiante?,egresados
+¿Cómo recibo noticias de la comunidad de egresados?,egresados
+¿Puedo actualizar mis datos profesionales en el registro de egresados?,egresados
+¿Con quién reviso una duda relacionada con mi registro como egresado?,egresados
+¿La universidad tiene algún programa de vinculación con egresados?,egresados
+¿Cómo confirmo que mi perfil quedó registrado como exalumno?,egresados
+¿Dónde se anuncian las reuniones de egresados?,egresados
+¿Qué debo hacer para crear mi perfil de egresado?,egresados
+"Terminé mis estudios, ¿cómo me integro al programa de seguimiento?",egresados
+¿Cómo puedo apoyar a la universidad como egresado?,egresados
+¿Dónde consulto los servicios disponibles para graduados?,egresados
+¿Cómo mantengo actualizada mi información en el portal de egresados?,egresados
+"Ya no recuerdo la contraseña de mi cuenta institucional, ¿cómo la restablezco?",recuperacion_contrasena
+¿Qué hago si el portal no acepta mi contraseña?,recuperacion_contrasena
+Necesito cambiar la clave de acceso de mi cuenta de alumno.,recuperacion_contrasena
+¿Dónde puedo recuperar las credenciales para entrar al sistema escolar?,recuperacion_contrasena
+"Mi contraseña expiró y no puedo iniciar sesión, ¿qué hago?",recuperacion_contrasena
+¿Cómo desbloqueo mi cuenta del portal universitario?,recuperacion_contrasena
+¿A qué página debo ir para restablecer mi clave?,recuperacion_contrasena
+"Perdí el acceso al correo institucional, ¿cómo recupero mi cuenta?",recuperacion_contrasena
+¿Cómo puedo solicitar una nueva contraseña del sistema integral?,recuperacion_contrasena
+¿Qué pasos sigo si olvidé mi clave institucional?,recuperacion_contrasena
+"El sistema dice que mis credenciales son incorrectas, ¿cómo lo soluciono?",recuperacion_contrasena
+¿Dónde pido ayuda para recuperar el acceso a mi cuenta?,recuperacion_contrasena
+¿Puedo restablecer la contraseña sin ir a servicios escolares?,recuperacion_contrasena
+Mi cuenta de estudiante quedó bloqueada; ¿cómo vuelvo a entrar?,recuperacion_contrasena
+¿Cómo actualizo la contraseña del portal de alumnos?,recuperacion_contrasena
+"No me llega el enlace para cambiar mi clave, ¿qué hago?",recuperacion_contrasena
+¿Con quién reviso un problema para iniciar sesión en la plataforma?,recuperacion_contrasena
+¿Cómo recupero mi usuario y contraseña de estudiante?,recuperacion_contrasena
+¿Hay algún procedimiento para recuperar mi acceso al sistema escolar?,recuperacion_contrasena
+Necesito volver a entrar a la plataforma y no recuerdo mi clave.,recuperacion_contrasena
+¿Cuándo empieza el trámite de reinscripción para el próximo cuatrimestre?,reinscripciones
+¿En qué sistema puedo completar mi reinscripción?,reinscripciones
+¿Qué fechas debo tener presentes para reinscribirme?,reinscripciones
+¿Cómo confirmo que mi reinscripción quedó registrada?,reinscripciones
+¿Dónde puedo revisar las materias disponibles para el siguiente periodo?,reinscripciones
+¿Qué hago si el sistema no me deja reinscribirme?,reinscripciones
+¿Puedo modificar mi carga académica después de inscribirme?,reinscripciones
+¿A quién solicito ayuda con mi proceso de reinscripción?,reinscripciones
+¿Dónde consulto si tengo algún requisito pendiente para reinscribirme?,reinscripciones
+¿Cómo sé si ya puedo elegir mis materias del próximo cuatrimestre?,reinscripciones
+¿Qué pasa si no hice la reinscripción en la fecha indicada?,reinscripciones
+¿Hay una guía para realizar la reinscripción paso a paso?,reinscripciones
+¿Cuándo se habilita el portal para seleccionar asignaturas?,reinscripciones
+¿Cómo verifico mi horario después de reinscribirme?,reinscripciones
+¿Es posible corregir una materia seleccionada durante la reinscripción?,reinscripciones
+¿Dónde publican el periodo de registro de materias?,reinscripciones
+Necesito apoyo porque no puedo completar la reinscripción en línea.,reinscripciones
+"Hola, ¿me puedes ayudar?",saludo
+"Buen día, tengo una consulta.",saludo
+"Buenas tardes, ¿estás disponible?",saludo
+"Hola, necesito información de la UPQ.",saludo
+"Qué tal, quisiera hacerte una pregunta.",saludo
+"Hola, ¿cómo funciona este asistente?",saludo
+"Saludos, ¿me apoyas con una duda?",saludo
+"Hola, ¿puedo consultarte algo?",saludo
+"Hey, ¿me ayudas un momento?",saludo
+"Buenas noches, quisiera hacer una consulta.",saludo
+"Hola, ¿me das información?",saludo
+"Hola, asistente, tengo una pregunta.",saludo
+¿Qué tal? Necesito orientación.,saludo
+"Hola, ¿puedes responder una duda?",saludo
+"Buen día, ¿me ayudas con información?",saludo
+¡Hola! Quiero consultar algo.,saludo
+"Buenas, ¿puedo hacerte una pregunta?",saludo
+"Hola, ¿sigues ahí?",saludo
+"Un saludo, quisiera pedir ayuda.",saludo
+"Qué onda, ¿me puedes orientar?",saludo
+¿Qué modalidades de titulación están disponibles para mi carrera?,titulacion
+¿Cuál es el primer paso para comenzar mi titulación?,titulacion
+¿Dónde consulto los requisitos para obtener el título?,titulacion
+"Ya concluí mis materias, ¿cómo inicio el trámite de titulación?",titulacion
+¿Qué documentos debo reunir para solicitar mi título?,titulacion
+¿Cómo doy seguimiento a mi proceso de titulación?,titulacion
+¿A qué oficina llevo la documentación para titularme?,titulacion
+¿Cuánto tiempo tarda normalmente la entrega del título?,titulacion
+¿Cómo puedo saber si mi título ya está listo?,titulacion
+¿Dónde solicito información sobre la cédula profesional?,titulacion
+¿Hay diferentes opciones para titularse en la UPQ?,titulacion
+¿Qué requisitos debo cumplir antes de iniciar la titulación?,titulacion
+¿Quién puede orientarme sobre los trámites para graduarme?,titulacion
+¿Cómo reviso el avance de mi solicitud de título?,titulacion
+¿Dónde entrego el expediente de titulación?,titulacion
+¿Qué pasos siguen después de terminar la carrera para obtener el título?,titulacion
+¿Debo hacer una cita para iniciar mi trámite de titulación?,titulacion
+¿Cómo solicito una constancia de que estoy en proceso de titulación?,titulacion
+¿Dónde consulto las fechas de recepción de documentos para titularme?,titulacion
+¿Puedo revisar en línea el estado de mi trámite de título?,titulacion
