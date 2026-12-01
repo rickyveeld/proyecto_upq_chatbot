@@ -1,54 +1,150 @@
-\# Chatbot UPQ
+# Chatbot UPQ - Asistente Virtual Universitario
 
+## 1. Descripción del proyecto
 
+Chatbot desarrollado mediante técnicas de Machine Learning y aprendizaje supervisado para identificar preguntas relacionadas con información y servicios de la Universidad Politécnica de Querétaro (UPQ).
 
-\## Descripción
+El sistema utiliza procesamiento de lenguaje natural mediante TF-IDF y un modelo de clasificación Support Vector Machine (SVM), con el propósito de identificar la intención de las preguntas y proporcionar respuestas relacionadas con los servicios universitarios.
 
-Sistema de recuperación y clasificación de información oficial
+## 2. Objetivo
 
-de la Universidad Politécnica de Querétaro mediante aprendizaje
+Desarrollar un asistente virtual que facilite el acceso a información universitaria mediante preguntas escritas en lenguaje natural.
 
-automático supervisado.
+## 3. Tecnologías utilizadas
 
+- Python 3.11
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Joblib
+- Streamlit
 
+## 4. Categorías de información
 
-\## Tecnologías
+El modelo actual reconoce 12 categorías:
 
-\- Python 3.11
+1. Admisiones
+2. Biblioteca
+3. Bolsa de trabajo
+4. Carreras
+5. Contacto
+6. Control escolar
+7. Equivalencias
+8. Movilidad
+9. Posgrado
+10. Preregistro
+11. Préstamos
+12. Servicios estudiantiles
 
-\- Pandas
+## 5. Requisitos
 
-\- NumPy
+- Python 3.11
+- Git
+- Conexión a internet para descargar el repositorio y las dependencias.
 
-\- Scikit-learn
+## 6. Instalación
 
-\- Matplotlib
+### Clonar el repositorio
 
-\- Seaborn
+```bash
+git clone https://github.com/rickyveeld/proyecto_upq_chatbot.git
+```
 
-\- Streamlit
+### Acceder a la carpeta
 
-\- Joblib
+```bash
+cd proyecto_upq_chatbot
+```
 
-\- Jupyter Notebook
+### Crear un entorno virtual
 
+```bash
+python -m venv venv
+```
 
+### Activar el entorno en Windows
 
-\## Estructura
+```bash
+venv\Scripts\activate
+```
 
-\- datos/
+### Instalar las dependencias
 
-\- notebooks/
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
 
-\- modelos/
+## 7. Ejecución del chatbot
 
-\- src/
+Para iniciar la aplicación, ejecutar:
 
-\- documentos/
+```bash
+streamlit run app.py
+```
 
+Streamlit abrirá la aplicación en el navegador.
 
+Si no se abre automáticamente, ingresar a:
 
-\## Estado
+http://localhost:8501
 
-En desarrollo.
+## 8. Modelo de Machine Learning
 
+Se entrenaron y compararon dos algoritmos de aprendizaje supervisado:
+
+- Support Vector Machine (SVM).
+- Regresión Logística.
+
+El modelo SVM fue seleccionado por obtener mejores resultados en la evaluación.
+
+### Resultados de evaluación
+
+| Modelo | Accuracy | Precision | Recall | F1-score |
+|---|---:|---:|---:|---:|
+| SVM | 0.8067 | 0.8295 | 0.8067 | 0.8009 |
+| Regresión Logística | 0.6975 | 0.7205 | 0.6975 | 0.6914 |
+
+## 9. Estructura del proyecto
+
+```text
+proyecto_upq_chatbot/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── datos/
+│   ├── dataset_upq.csv
+│   ├── dataset_upq_v2.csv
+│   └── dataset_upq_v3.csv
+│
+├── modelos/
+│   ├── modelo.pkl
+│   └── vectorizador.pkl
+│
+├── notebooks/
+│   └── entrenamiento_chatbot.ipynb
+│
+├── documentos/
+│   └── fuentes.md
+│
+└── src/
+```
+
+## 10. Limitaciones de la versión actual
+
+Esta versión utiliza clasificación de intenciones mediante SVM y respuestas asociadas a las categorías identificadas.
+
+El sistema todavía no incorpora búsqueda semántica avanzada ni recuperación automática de información desde internet. Por ello, algunas respuestas pueden ser generales o no corresponder completamente a la pregunta del usuario.
+
+## 11. Mejoras futuras
+
+- Ampliación de la base de conocimiento.
+- Incorporación de información institucional oficial.
+- Implementación de búsqueda semántica.
+- Mejora de la precisión en la identificación de intenciones.
+- Respuestas más específicas y contextualizadas.
