@@ -1,0 +1,835 @@
+﻿texto,intencion
+tienen numero de telefono,contacto
+quien descubrio america,fuera_contexto
+"Quiero conocer las materias de una ingeniería, ¿dónde las veo?",carreras
+que pelicula puedo ver,fuera_contexto
+¿Cómo puedo tramitar una baja de materias?,control_escolar
+cuando cierra la reinscripcion,reinscripciones
+como funciona un motor,fuera_contexto
+¿Qué necesito para ingresar a un posgrado?,posgrado
+"Necesito llenar mis datos antes de presentar el proceso de ingreso, ¿dónde?",preregistro
+hay posgrados en la upq,posgrado
+hay trabajos para egresados,bolsa_trabajo
+¿La biblioteca tiene material de investigación?,biblioteca
+"Quiero generar mi registro inicial, ¿qué sitio utilizo?",preregistro
+¿Dónde encuentro información sobre empleabilidad?,bolsa_trabajo
+¿Dónde ingreso mis datos personales como aspirante?,preregistro
+¿Dónde reviso la fecha límite para entregar un libro?,prestamos
+¿Dónde encuentro información para aspirantes de nuevo ingreso?,admisiones
+¿Cómo se inicia el trámite de admisión para nuevo ingreso?,admisiones
+me despido,despedida
+donde recojo mi titulo,titulacion
+hay examen para entrar,admisiones
+¿Cómo solicito una equivalencia de estudios?,equivalencias
+¿Dónde puedo recibir apoyo para elaborar mi currículum?,bolsa_trabajo
+link para registrar aspirantes,preregistro
+Quiero conocer los canales oficiales de comunicación.,contacto
+hay intercambios para ingenierias,movilidad
+Me interesa participar en un programa internacional.,movilidad
+me puedo cambiar de universidad,equivalencias
+hay eventos para exalumnos,egresados
+¿Dónde consulto las oportunidades de intercambio?,movilidad
+hay becas deportivas,becas
+Busco información de estancias académicas en otras universidades.,movilidad
+Quiero conocer los recursos de la biblioteca universitaria.,biblioteca
+que apoyos ofrece la universidad,servicios_estudiantiles
+Tengo dudas sobre el registro inicial para aspirantes.,preregistro
+problemas con mi reinscripcion,reinscripciones
+quiero estudiar en la poli,admisiones
+cuanto dura una maestria,posgrado
+¿Qué pasa con mis materias si me cambio de institución?,equivalencias
+"Ya aprobé algunas materias, ¿tengo que volver a cursarlas?",equivalencias
+¿Qué servicios de acompañamiento están disponibles para alumnos?,servicios_estudiantiles
+cuanto cuesta estudiar en la upq,costos_pagos
+¿Cómo inicio mi registro en línea?,preregistro
+becas para nuevo ingreso,becas
+¿Dónde reviso las vacantes disponibles?,bolsa_trabajo
+¿La universidad acepta equivalencias académicas?,equivalencias
+ya no tengo dudas,despedida
+puedo renovar mi beca,becas
+donde veo las materias de mi carrera,carreras
+Quiero conocer los servicios disponibles para estudiantes.,servicios_estudiantiles
+que puedo estudiar despues de titularme,posgrado
+necesito recuperar mi acceso,recuperacion_contrasena
+Necesito información sobre mi estatus como alumno.,control_escolar
+"Estoy por terminar la preparatoria y quiero entrar a la UPQ, ¿qué hago?",admisiones
+que maestrias tienen,posgrado
+me interesa una estancia internacional,movilidad
+hay servicios para exalumnos,egresados
+¿La universidad ayuda a conectar egresados con empresas?,bolsa_trabajo
+que servicios tienen para alumnos,servicios_estudiantiles
+¿La universidad organiza actividades extracurriculares?,servicios_estudiantiles
+xyzabc,fuera_contexto
+¿Dónde se atienden los trámites de documentación escolar?,control_escolar
+como paso al siguiente cuatrimestre,reinscripciones
+¿Cómo puedo saber si hay inscripciones para posgrado?,posgrado
+cuanto mide la luna,fuera_contexto
+¿Hay oportunidades de empleo para recién egresados?,bolsa_trabajo
+no me deja entrar al portal,recuperacion_contrasena
+hay clases mañana,calendario_escolar
+Necesito saber dónde está ubicada la UPQ.,contacto
+¿Qué servicios complementarios ofrece la universidad a sus alumnos?,servicios_estudiantiles
+necesito el calendario de actividades,calendario_escolar
+¿Hay alguna carrera enfocada en automóviles?,carreras
+Quiero investigar qué libros tiene la universidad.,biblioteca
+"Me interesa estudiar en la UPQ, ¿cómo solicito mi ingreso?",admisiones
+¿Puedo solicitar reconocimiento de créditos académicos?,equivalencias
+ey,saludo
+¿Existen programas para conseguir prácticas profesionales?,bolsa_trabajo
+asdfghjkl,fuera_contexto
+¿Qué hago después de llenar el formulario de aspirante?,preregistro
+¿Cómo obtengo mi número de registro?,preregistro
+quiero aprender a cocinar,fuera_contexto
+quiero estudiar temporalmente fuera,movilidad
+¿Cómo puedo enterarme de ofertas de trabajo?,bolsa_trabajo
+¿Cómo puedo participar en actividades de vinculación laboral?,bolsa_trabajo
+¿La UPQ ayuda a sus alumnos a encontrar empleo?,bolsa_trabajo
+¿La UPQ comparte convocatorias de reclutamiento?,bolsa_trabajo
+¿Existen ferias de empleo en la universidad?,bolsa_trabajo
+¿Qué documentos necesito para solicitar equivalencias?,equivalencias
+¿Cómo saber si una materia que cursé tiene equivalencia?,equivalencias
+¿Dónde se encuentra la biblioteca de la UPQ?,biblioteca
+con que universidades tienen convenio,movilidad
+Quiero cambiarme de institución y aprovechar materias cursadas.,equivalencias
+muy buenas,saludo
+¿Qué requisitos existen para utilizar el servicio de préstamo?,prestamos
+¿Dónde encuentro la duración y el mapa curricular de una carrera?,carreras
+recomiendame una cancion,fuera_contexto
+¿Dónde publican las oportunidades de movilidad internacional?,movilidad
+¿Cómo guardo mis datos en el sistema de aspirantes?,preregistro
+puedo estudiar fuera de mexico,movilidad
+"Quiero continuar mis estudios con un posgrado, ¿qué opciones hay?",posgrado
+existe una comunidad de egresados,egresados
+link del registro de egresados,egresados
+cuando publican resultados de becas,becas
+¿Qué documentos necesito para un trámite escolar?,control_escolar
+¿La universidad realiza procesos de nuevo ingreso?,admisiones
+Quiero comparar las carreras que ofrece la universidad.,carreras
+todo bien gracias,despedida
+"Quiero solicitar un lugar en la universidad, ¿qué proceso corresponde?",admisiones
+hay ferias de empleo,bolsa_trabajo
+necesito apoyo economico,becas
+Me gustaría obtener información sobre una maestría.,posgrado
+¿Cómo solicito un certificado de estudios?,control_escolar
+¿Es posible cambiarme de universidad sin empezar desde cero?,equivalencias
+como saco una beca,becas
+eso seria todo,despedida
+recomiendame videojuegos,fuera_contexto
+¿Dónde encuentro información sobre investigación y posgrado?,posgrado
+que piden para ingresar,admisiones
+¿Hay orientación para incorporarme al mercado laboral?,bolsa_trabajo
+cuando empiezan las admisiones,admisiones
+¿La universidad tiene programas para egresados?,posgrado
+¿Dónde puedo revisar las oportunidades de ingreso?,admisiones
+¿Dónde puedo encontrar el directorio institucional?,contacto
+¿Puedo cursar materias en otra institución?,movilidad
+¿Qué especialidades profesionales puedo estudiar en la UPQ?,carreras
+te agradezco,despedida
+¿Qué alternativas de estudio ofrece la universidad?,carreras
+olvide mis credenciales,recuperacion_contrasena
+¿Dónde consulto el plan de estudios de un programa de posgrado?,posgrado
+¿Hay programas para estudiar en el extranjero?,movilidad
+que es un dinosaurio,fuera_contexto
+hay descuentos para alumnos,becas
+Necesito crear mi registro para entrar a la UPQ.,preregistro
+mi contraseña no funciona,recuperacion_contrasena
+cuantos planetas existen,fuera_contexto
+¿Qué servicios de consulta ofrece la biblioteca?,biblioteca
+donde registro mis datos como egresado,egresados
+¿Qué opciones de posgrado ofrece la universidad?,posgrado
+entregue tarde un libro,prestamos
+¿Dónde encuentro orientación sobre reconocimiento de asignaturas?,equivalencias
+puedo estudiar en otro pais,movilidad
+cuanto cuesta el examen de ingreso,costos_pagos
+cuando empiezan las clases,calendario_escolar
+"Quiero estudiar una maestría en la UPQ, ¿dónde me informo?",posgrado
+quiero restablecer mi acceso,recuperacion_contrasena
+¿Qué actividades puedo realizar además de tomar clases?,servicios_estudiantiles
+como aplico a movilidad academica,movilidad
+como me titulo,titulacion
+planes de estudio de las ingenierias,carreras
+hay becas por promedio,becas
+¿Qué pasos debo seguir para ser admitido?,admisiones
+tengo dudas sobre mi registro de egresado,egresados
+como contacto al area de egresados,egresados
+Quiero estudiar un semestre en otra universidad.,movilidad
+¿Dónde consulto las colecciones disponibles?,biblioteca
+¿Con quién puedo orientarme sobre una estancia en otra universidad?,movilidad
+Necesito información sobre vinculación laboral y vacantes.,bolsa_trabajo
+cuando inicia el registro de materias,reinscripciones
+¿Cómo puedo convertirme en alumno de la UPQ?,admisiones
+necesito entrar al portal de egresados,egresados
+¿Qué recursos ofrece la universidad para acompañar a sus alumnos?,servicios_estudiantiles
+que becas ofrecen,becas
+¿Dónde puedo solicitar apoyo si tengo un problema escolar?,servicios_estudiantiles
+hay recargos por pagar tarde,costos_pagos
+"Necesito comunicarme con la universidad, ¿dónde busco sus medios oficiales?",contacto
+nos vemos,despedida
+hay movilidad internacional,movilidad
+que necesito para entrar,admisiones
+¿Cómo puedo conocer las convocatorias de intercambio estudiantil?,movilidad
+¿Cómo puedo comunicarme con las oficinas de la universidad?,contacto
+puedo hacer una reinscripcion tardia,reinscripciones
+¿La UPQ revisa materias aprobadas en otra escuela?,equivalencias
+hola chatbot,saludo
+Necesito orientación para transferir mis estudios a la UPQ.,equivalencias
+¿Puedo solicitar varios libros al mismo tiempo?,prestamos
+¿Hay bases de datos académicas disponibles para alumnos?,biblioteca
+¿Hay programas de apoyo para la comunidad universitaria?,servicios_estudiantiles
+¿Dónde consulto las reglas para préstamo de libros?,prestamos
+¿Puedo cursar un semestre en otra universidad mediante la UPQ?,movilidad
+necesito mi historial academico,control_escolar
+¿Cómo puedo conocer los programas de posgrado disponibles?,posgrado
+¿La UPQ tiene actividades para integrar a los alumnos?,servicios_estudiantiles
+¿La biblioteca tiene libros de programación?,biblioteca
+buenos dias,saludo
+¿Cómo puedo contactar al área de admisiones?,contacto
+hola como estas,saludo
+¿Qué materias se llevan en las diferentes carreras?,carreras
+Quiero conocer las oportunidades de empleo para mi perfil.,bolsa_trabajo
+donde entrego documentos para mi beca,becas
+direccion de la upq,contacto
+¿Qué área lleva los registros académicos de los alumnos?,control_escolar
+donde veo mis califs,control_escolar
+tienen biblioteca digital,biblioteca
+¿La UPQ organiza eventos de reclutamiento?,bolsa_trabajo
+¿Dónde se presenta una solicitud para equivalencia de materias?,equivalencias
+¿Dónde reviso mi situación académica?,control_escolar
+"Estudié en otra universidad, ¿puedo revalidar materias?",equivalencias
+donde veo ofertas laborales,bolsa_trabajo
+¿Dónde puedo consultar mi historial académico?,control_escolar
+¿Qué opciones de atención existen para la comunidad estudiantil?,servicios_estudiantiles
+hay apoyo para estudiantes,servicios_estudiantiles
+donde esta la bolsa de trabajo,bolsa_trabajo
+que estudios de posgrado ofrecen,posgrado
+"Necesito devolver un ejemplar, ¿dónde hago la entrega?",prestamos
+necesito orientacion estudiantil,servicios_estudiantiles
+¿La universidad comparte ofertas de prácticas?,bolsa_trabajo
+¿Cómo revisan si una materia de otra institución es equivalente?,equivalencias
+como participo en eventos de egresados,egresados
+¿La universidad ofrece educación después de la licenciatura?,posgrado
+nos vemos despues,despedida
+¿La universidad cuenta con apoyo para los alumnos?,servicios_estudiantiles
+¿La UPQ tiene programas de bienestar estudiantil?,servicios_estudiantiles
+¿Cómo devuelvo un libro que saqué de la biblioteca?,prestamos
+como recupero mi cuenta de alumno,recuperacion_contrasena
+¿Hay algún procedimiento para devolver material prestado?,prestamos
+¿Puedo validar materias de una carrera anterior?,equivalencias
+hay eventos para alumnos,servicios_estudiantiles
+¿Hay computadoras disponibles para consultar información?,biblioteca
+Quiero conocer todas las carreras disponibles.,carreras
+¿Qué licenciaturas o ingenierías ofrece la UPQ?,carreras
+¿Dónde pregunto si mis estudios anteriores son reconocidos?,equivalencias
+donde hago mi reinscripcion,reinscripciones
+¿Qué sucede si entrego tarde un libro prestado?,prestamos
+¿Qué requisitos suelen solicitar para ingresar a un posgrado?,posgrado
+¿Dónde puedo informarme sobre becas y apoyos para alumnos?,becas
+¿Cómo puedo conocer los horarios de la biblioteca?,biblioteca
+Me interesa estudiar una maestría en la UPQ.,posgrado
+¿Cómo puedo solicitar un certificado de estudios?,control_escolar
+¿Con quién reviso un problema con mis materias inscritas?,control_escolar
+¿El registro de aspirantes se hace por internet?,preregistro
+que hay,saludo
+¿La universidad cuenta con instalaciones deportivas?,servicios_estudiantiles
+hola,saludo
+como elijo mis materias,reinscripciones
+¿Qué programas de especialización académica están disponibles?,posgrado
+¿Existe un catálogo digital de libros?,biblioteca
+"Quiero buscar trabajo, ¿la universidad tiene bolsa de empleo?",bolsa_trabajo
+no se que escribir,fuera_contexto
+¿Cómo puedo solicitar un préstamo de libros?,prestamos
+como hago una equivalencia,equivalencias
+"Soy aspirante, ¿dónde puedo comenzar?",admisiones
+hay maestrias,posgrado
+¿Cómo obtengo una constancia para un trámite externo?,control_escolar
+¿Cómo puedo localizar las diferentes áreas de la universidad?,contacto
+cuanto cuesta la reinscripcion,costos_pagos
+¿Puedo ingresar a un semestre avanzado si ya estudié antes?,equivalencias
+tengo mal una calificacion,control_escolar
+¿Cómo obtengo acceso al formulario de preregistro?,preregistro
+donde esta la biblioteca,biblioteca
+¿Qué sucede si entrego un libro después de la fecha indicada?,prestamos
+Necesito información sobre revalidación o equivalencia de estudios.,equivalencias
+¿Dónde puedo encontrar las noticias de la UPQ?,contacto
+¿Cómo puedo comunicarme con la UPQ?,contacto
+¿Dónde encuentro información general sobre la universidad?,contacto
+¿Cómo puedo preguntar por la próxima convocatoria de maestría?,posgrado
+¿Dónde puedo encontrar material para mis tareas?,biblioteca
+Quiero saber si puedo pedir un libro por unos días.,prestamos
+¿La universidad ofrece formación académica de nivel maestría?,posgrado
+¿Existe un servicio para vincular alumnos con empleadores?,bolsa_trabajo
+"Me interesa estudiar una ingeniería, ¿cuáles ofrecen?",carreras
+ya curse materias en otra uni,equivalencias
+¿Existen intercambios con universidades extranjeras?,movilidad
+¿Cómo localizo un libro dentro del catálogo de la biblioteca?,biblioteca
+¿La universidad cuenta con programas de licenciatura?,carreras
+¿Dónde puedo encontrar vacantes para trabajar al terminar mi carrera?,bolsa_trabajo
+¿La UPQ tiene programas de ingeniería y licenciatura?,carreras
+donde esta el portal de egresados,egresados
+¿Dónde capturo mis datos para participar en la convocatoria?,preregistro
+que paises tienen para intercambio,movilidad
+¿Cómo encuentro material de investigación en la biblioteca?,biblioteca
+link para recuperar contraseña,recuperacion_contrasena
+"Me interesa el área administrativa, ¿qué puedo estudiar?",carreras
+donde puedo comprar ropa,fuera_contexto
+holi,saludo
+¿Qué enlace debo abrir para capturar mis datos como aspirante?,preregistro
+¿Cómo puedo llevarme un libro de la biblioteca a casa?,prestamos
+donde saco mi certificado,control_escolar
+¿Qué requisitos debo revisar para solicitar un intercambio?,movilidad
+¿Cómo solicito una equivalencia de asignaturas?,equivalencias
+¿La UPQ tiene lugares para estudiantes de nuevo ingreso?,admisiones
+donde queda la uni,contacto
+¿Qué opciones académicas hay para elegir?,carreras
+¿Dónde puedo consultar la oferta de posgrado?,posgrado
+¿Me pueden reconocer asignaturas que ya cursé?,equivalencias
+como hago mi carga academica,reinscripciones
+Me interesa saber qué puedo estudiar en esta universidad.,carreras
+no aparece mi pago,costos_pagos
+como entro a una maestria,posgrado
+quiero estudiar un tiempo en otro pais,movilidad
+¿Dónde puedo recibir orientación estudiantil?,servicios_estudiantiles
+¿En qué apartado encuentro información para aspirantes de posgrado?,posgrado
+quiero validar mis creditos,equivalencias
+Necesito comunicarme con alguien de la universidad.,contacto
+¿Cómo puedo acceder a la bolsa de trabajo universitaria?,bolsa_trabajo
+pasa link del preregistro,preregistro
+¿La UPQ tiene estudios de nivel superior a licenciatura?,posgrado
+¿Qué debo hacer para solicitar movilidad académica?,movilidad
+¿Cuál es la página web oficial de la universidad?,contacto
+puedo estudiar en europa,movilidad
+¿Con quién puedo revisar mi expediente académico?,control_escolar
+perfecto gracias,despedida
+¿Puedo reservar un libro que está prestado?,prestamos
+¿Cómo puedo obtener mi historial académico?,control_escolar
+¿Qué necesito revisar antes de iniciar mi solicitud de ingreso?,admisiones
+hay convenios para estudiar en el extranjero,movilidad
+quiero actualizar mis datos de egresado,egresados
+¿La UPQ revisa mi historial académico de otra universidad?,equivalencias
+como me pre registro,preregistro
+¿Hay actividades de integración para estudiantes de nuevo ingreso?,servicios_estudiantiles
+¿Qué requisitos necesito para hacer un intercambio?,movilidad
+¿Dónde puedo recibir orientación sobre movilidad?,movilidad
+¿Existe un proceso para acreditar materias cursadas fuera de la UPQ?,equivalencias
+¿Existen convocatorias para ingresar a una maestría?,posgrado
+¿Existe algún área que atienda necesidades de los alumnos?,servicios_estudiantiles
+¿Cómo puedo solicitar información sobre posgrados?,posgrado
+¿Dónde puedo consultar ofertas laborales para recién egresados?,bolsa_trabajo
+buenas,saludo
+hasta luego,despedida
+oferta educativa upq,carreras
+como transfiero mis estudios,equivalencias
+¿Hay opciones para estudiar y trabajar al mismo tiempo?,posgrado
+Me gustaría entrar a esta universidad el próximo periodo.,admisiones
+¿Cuál es la dirección del portal institucional?,contacto
+¿Qué opciones académicas tiene la Politécnica?,carreras
+¿La universidad tiene la carrera de inteligencia artificial?,carreras
+¿Qué debo hacer para corregir mis datos escolares?,control_escolar
+cuando inicia el ciclo escolar,calendario_escolar
+cuando empiezan las vacaciones,calendario_escolar
+cuanto tengo que pagar,costos_pagos
+Quiero conocer los programas de apoyo para estudiantes.,servicios_estudiantiles
+¿Dónde puedo consultar las fechas de reinscripción?,reinscripciones
+hay vacantes para alumnos,bolsa_trabajo
+hay computadoras en biblioteca,biblioteca
+Necesito orientación sobre un trámite de servicios escolares.,control_escolar
+tengo problemas con mi password,recuperacion_contrasena
+quiero corregir mis datos escolares,control_escolar
+¿Dónde puedo consultar las etapas para ingresar a la universidad?,admisiones
+no recuerdo mi password,recuperacion_contrasena
+Necesito conocer la duración de los programas de posgrado.,posgrado
+pagina para registrarme como aspirante,preregistro
+"Estoy pensando en estudiar en la UPQ, ¿qué hago primero?",admisiones
+¿Qué debo hacer si quiero ingresar el próximo ciclo?,admisiones
+¿Existe movilidad nacional para los estudiantes?,movilidad
+¿Cómo reviso los requisitos para ser aspirante?,admisiones
+holaaa,saludo
+como descargo mi comprobante de pago,costos_pagos
+como renuevo un libro prestado,prestamos
+que puedo estudiar ahi,carreras
+puedo estudiar en otra universidad y regresar,movilidad
+hay prestamos bancarios,fuera_contexto
+¿Dónde puedo buscar libros por título o autor?,biblioteca
+Busco opciones para especializarme después de terminar mi carrera.,posgrado
+cuando es el examen de admision,admisiones
+¿Cómo se solicita un lugar para estudiar en la UPQ?,admisiones
+¿Cómo me entero de las fechas del proceso de admisión?,admisiones
+¿Hay que llenar algún formulario antes de solicitar ingreso?,preregistro
+¿Qué opciones de intercambio hay para alumnos de la UPQ?,movilidad
+¿Cuál es la página oficial de la universidad?,contacto
+cuando tengo que devolver el libro,prestamos
+cuando regresamos a clases,calendario_escolar
+recomiendame una serie,fuera_contexto
+como le hago para ingresar,admisiones
+¿Cómo funciona la movilidad estudiantil?,movilidad
+cuales son las opciones de titulacion,titulacion
+¿Cómo puedo encontrar oportunidades laborales por medio de la UPQ?,bolsa_trabajo
+¿Dónde puedo consultar los avisos oficiales?,contacto
+¿Dónde puedo revisar los requisitos de posgrado?,posgrado
+¿Qué programas ayudan a los alumnos durante su carrera?,servicios_estudiantiles
+ya termine mi carrera,egresados
+como me voy de intercambio,movilidad
+¿En qué sección aparecen los planes de estudio de las carreras?,carreras
+¿La UPQ organiza actividades culturales?,servicios_estudiantiles
+como me reinscribo,reinscripciones
+cuando aceptan nuevos alumnos,admisiones
+¿La biblioteca presta material para estudiar?,prestamos
+¿A quién debo acudir para revisar mis materias aprobadas?,equivalencias
+como cocinar arroz,fuera_contexto
+me cuentan las materias que ya pase,equivalencias
+"Busco el enlace para iniciar mi preregistro, ¿dónde está?",preregistro
+"Quiero transferirme a la UPQ, ¿qué debo consultar?",equivalencias
+como solicito un intercambio,movilidad
+¿La universidad ofrece orientación psicológica?,servicios_estudiantiles
+¿En qué apartado ingreso mis datos personales para el preregistro?,preregistro
+no pude realizar mi reinscripcion,reinscripciones
+Necesito saber a qué departamento debo dirigirme.,contacto
+¿Hay estudios de especialización en la UPQ?,posgrado
+como consulto el estado de mi titulo,titulacion
+¿Cómo puedo conocer los convenios académicos disponibles?,movilidad
+¿Hay libros disponibles para estudiar ingeniería?,biblioteca
+gracias por la informacion,despedida
+¿Qué carreras están disponibles actualmente en la UPQ?,carreras
+¿Cómo puedo contactar a la universidad para pedir informes?,contacto
+"Quiero entrar a la UPQ, ¿qué tengo que hacer?",admisiones
+donde compro libros de cocina,fuera_contexto
+¿Dónde puedo revisar mis calificaciones oficiales?,control_escolar
+cuando empieza el nuevo cuatrimestre,calendario_escolar
+Necesito información sobre constancias de estudios.,control_escolar
+como saco mi ficha de ingreso,admisiones
+quiero conseguir trabajo,bolsa_trabajo
+¿Qué programas de ingeniería puedo estudiar en la UPQ?,carreras
+cuando vence mi pago,costos_pagos
+¿Puedo realizar movilidad durante mi carrera?,movilidad
+¿Dónde puedo consultar los medios de atención?,contacto
+hay actividades extracurriculares,servicios_estudiantiles
+¿Dónde se anuncian las oportunidades de empleo para egresados?,bolsa_trabajo
+cuales son las cuotas escolares,costos_pagos
+¿Dónde comienzo a llenar la solicitud preliminar?,preregistro
+¿La UPQ cuenta con programas para estudiar después de la licenciatura?,posgrado
+donde puedo pedir ayuda,servicios_estudiantiles
+¿Puedo renovar el préstamo de un libro?,prestamos
+la uni me ayuda a conseguir empleo,bolsa_trabajo
+me quiero ir al extranjero,movilidad
+que tal,saludo
+pasa la pagina oficial,contacto
+¿Puedo consultar revistas y publicaciones académicas?,biblioteca
+¿Qué hago para completar el preregistro en línea?,preregistro
+que talleres tienen,servicios_estudiantiles
+¿A qué área debo acudir para preguntar por equivalencias?,equivalencias
+¿Puedo continuar mis estudios sin repetir asignaturas ya aprobadas?,equivalencias
+donde pago mi inscripcion,costos_pagos
+¿Qué programas académicos imparte la universidad?,carreras
+"Quiero vivir una experiencia académica en otra institución, ¿cómo participo?",movilidad
+"Necesito encontrar bibliografía para una tarea, ¿qué recurso uso?",biblioteca
+requisitos para salir de intercambio,movilidad
+¿Cómo inicio el registro previo de aspirante?,preregistro
+¿Cómo puedo conocer los eventos para estudiantes?,servicios_estudiantiles
+cuanto es dos mas dos,fuera_contexto
+muchas gracias por tu ayuda,despedida
+¿Dónde consulto las convocatorias de movilidad?,movilidad
+¿Dónde encuentro información de las carreras de la UPQ?,carreras
+requisitos para obtener una beca,becas
+donde registro mis materias,reinscripciones
+¿La UPQ tiene programas de movilidad estudiantil?,movilidad
+que ingenierias tienen,carreras
+quiero registrarme como exalumno,egresados
+cual es el telefono de la upq,contacto
+como hago una pizza,fuera_contexto
+¿Cómo puedo comunicarme con servicios escolares?,control_escolar
+¿Puedo solicitar que una materia que ya cursé cuente en mi carrera?,equivalencias
+donde solicito mi titulo,titulacion
+q carreras hay,carreras
+quien invento el telefono,fuera_contexto
+¿Dónde consulto las reglas de préstamo de la biblioteca?,prestamos
+¿Puedo utilizar la biblioteca aunque no tenga clase?,biblioteca
+como restablezco mi contraseña,recuperacion_contrasena
+cuando acaba el periodo escolar,calendario_escolar
+¿Qué apoyos están disponibles para la comunidad estudiantil?,servicios_estudiantiles
+buen dia,saludo
+¿La UPQ ofrece estudios relacionados con manufactura?,carreras
+quien es el hombre araña,fuera_contexto
+¿Dónde encuentro anuncios de empresas que buscan profesionistas?,bolsa_trabajo
+cual es el animal mas rapido,fuera_contexto
+donde lleno mis datos de aspirante,preregistro
+¿Qué programas de educación avanzada ofrece la UPQ?,posgrado
+¿Cómo se solicita participar en un programa de movilidad?,movilidad
+hello,saludo
+¿Cuánto tiempo puedo conservar un libro prestado?,prestamos
+¿Dónde está el catálogo de libros de la universidad?,biblioteca
+¿Puedo llevarme libros de la biblioteca a casa?,prestamos
+¿Cómo puedo pedir una constancia de inscripción?,control_escolar
+¿El preregistro se realiza por internet?,preregistro
+¿Dónde reviso la oferta de maestrías de la universidad?,posgrado
+Necesito orientación para ingresar a la Politécnica.,admisiones
+¿Cómo puedo consultar mi avance académico?,control_escolar
+cuando puedo inscribir mis materias,reinscripciones
+¿Qué documentos se consultan para reconocer estudios previos?,equivalencias
+¿Se pueden prestar materiales bibliográficos a domicilio?,prestamos
+gracias adios,despedida
+¿Qué tengo que cumplir para ser aceptado en la UPQ?,admisiones
+¿Dónde consulto los procedimientos de reinscripción?,reinscripciones
+¿Qué trámite debo hacer para solicitar una baja temporal?,control_escolar
+¿Cómo se realiza la comparación de contenidos para equivalencias?,equivalencias
+¿Puedo estudiar un periodo en una universidad con convenio?,movilidad
+No encuentro el formulario para aspirantes.,preregistro
+no recuerdo mi clave de acceso,recuperacion_contrasena
+¿Dónde puedo solicitar información sobre reinscripciones?,reinscripciones
+hay intercambios internacionales,movilidad
+¿Dónde encuentro el acceso al registro de nuevo ingreso?,preregistro
+¿Cómo puedo solicitar documentos oficiales de mis estudios?,control_escolar
+¿Qué pasos debo seguir para participar en el proceso de admisión?,admisiones
+"Estudié materias en otra universidad, ¿puedo pedir que me las reconozcan?",equivalencias
+que necesito para titularme,titulacion
+¿La UPQ cuenta con actividades para estudiantes?,servicios_estudiantiles
+perdi un libro de la biblioteca,prestamos
+"No encuentro el formulario de registro inicial, ¿dónde lo busco?",preregistro
+Busco los medios oficiales para hacer una consulta general.,contacto
+cuanto cuesta la ficha,costos_pagos
+¿Puedo pedir prestado un libro durante las vacaciones?,prestamos
+¿Dónde puedo consultar material académico?,biblioteca
+¿Cómo me entero de ferias de empleo organizadas por la universidad?,bolsa_trabajo
+cuando son los examenes,calendario_escolar
+¿La universidad tiene convenios para estudiar en otra institución?,movilidad
+¿Dónde consulto los apoyos disponibles para la comunidad estudiantil?,servicios_estudiantiles
+¿Dónde consulto el perfil de ingreso de cada carrera?,carreras
+¿La UPQ apoya a los alumnos que quieren hacer intercambios?,movilidad
+cuando son los periodos de evaluacion,calendario_escolar
+¿Dónde puedo revisar los trámites para egresar?,control_escolar
+¿La universidad tiene biblioteca para sus estudiantes?,biblioteca
+que licenciaturas hay,carreras
+¿Cómo puedo saber de qué trata cada programa educativo?,carreras
+puedo pedir otro libro prestado,prestamos
+¿Dónde puedo encontrar los datos de contacto?,contacto
+cuando termina el cuatrimestre,calendario_escolar
+¿Dónde puedo revisar todas las carreras disponibles?,carreras
+Quisiera saber cómo entrar a la universidad.,admisiones
+¿La biblioteca cuenta con recursos digitales?,biblioteca
+¿Hay información sobre estudios de maestría?,posgrado
+¿La UPQ tiene información para quienes todavía no son alumnos?,admisiones
+como veo el catalogo,biblioteca
+¿Dónde puedo consultar el directorio institucional?,contacto
+cuando abren las becas,becas
+¿Cómo localizo los medios de atención oficiales de la UPQ?,contacto
+dime un chiste,fuera_contexto
+¿Cómo puedo participar en actividades universitarias?,servicios_estudiantiles
+¿Qué documentos se necesitan para un intercambio?,movilidad
+puedo continuar mi carrera aqui,equivalencias
+¿Qué servicios ofrece la UPQ a sus estudiantes?,servicios_estudiantiles
+¿Dónde consulto el trámite para reconocer estudios anteriores?,equivalencias
+cuanto cuesta el cuatrimestre,costos_pagos
+que empresas contratan alumnos,bolsa_trabajo
+no puedo entrar a mi cuenta,recuperacion_contrasena
+necesito comprobar que soy alumno,control_escolar
+sale gracias,despedida
+puedo cambiarme sin perder materias,equivalencias
+dime una receta de cocina,fuera_contexto
+¿Dónde puedo consultar la oferta educativa?,carreras
+buenas noches,saludo
+¿Cómo puedo reportar un problema con un préstamo?,prestamos
+donde consulto el proceso de reinscripcion,reinscripciones
+¿A quién debo acudir si tengo un error en mis calificaciones?,control_escolar
+¿Cómo puedo participar en el proceso de admisión?,admisiones
+tienen ingenieria en tecnologias,carreras
+¿Qué puedo estudiar si me gusta la programación?,carreras
+quiero comprar una television,fuera_contexto
+me revalidan materias,equivalencias
+donde veo mi avance academico,control_escolar
+todavia puedo entrar?,admisiones
+¿Cómo puedo comparar los programas académicos que ofrecen?,carreras
+como recupero mi usuario institucional,recuperacion_contrasena
+¿Dónde puedo encontrar información institucional?,contacto
+¿Cómo puedo completar mi preregistro?,preregistro
+como recupero mi contraseña,recuperacion_contrasena
+¿Dónde consulto oportunidades laborales relacionadas con mi carrera?,bolsa_trabajo
+¿Cómo puedo acceder a los recursos bibliográficos?,biblioteca
+Quiero comunicarme con servicios escolares.,contacto
+¿Cómo envío mis datos para el proceso de admisión?,preregistro
+como hacer ejercicio,fuera_contexto
+Busco información sobre los servicios bibliotecarios de la UPQ.,biblioteca
+"Quiero visitar el portal de la universidad, ¿cuál es la dirección?",contacto
+cual es el mejor procesador,fuera_contexto
+que debo hacer para graduarme,titulacion
+cuanto cuesta un boleto de avion,fuera_contexto
+¿Qué actividades puedo realizar fuera de mis clases?,servicios_estudiantiles
+donde entrego mis documentos de titulacion,titulacion
+que dias no hay clases,calendario_escolar
+hay ingenieria automotriz,carreras
+como cuidar un perro,fuera_contexto
+cuanto tarda el titulo,titulacion
+como preparar cafe,fuera_contexto
+¿Dónde puedo consultar mis calificaciones?,control_escolar
+donde busco chamba,bolsa_trabajo
+¿Cómo puedo revisar la fecha de devolución?,prestamos
+cuando inicia el siguiente periodo,calendario_escolar
+servicios para la comunidad estudiantil,servicios_estudiantiles
+cuanto cobran de colegiatura,costos_pagos
+¿Cómo se solicita una estancia académica?,movilidad
+¿La universidad tiene redes sociales oficiales?,contacto
+como consigo mi kardex,control_escolar
+¿Cómo puedo participar en movilidad?,movilidad
+¿Dónde encuentro información sobre servicios de apoyo estudiantil?,servicios_estudiantiles
+¿Hay apoyo u orientación para el bienestar de los estudiantes?,servicios_estudiantiles
+Quiero saber si puedo salir de intercambio como estudiante.,movilidad
+¿Dónde veo el plan de estudios de cada carrera?,carreras
+¿Se pueden reservar libros que están prestados?,prestamos
+¿Cómo solicito un documento que compruebe que soy estudiante?,control_escolar
+gracias por ayudarme,despedida
+¿Cómo puedo conocer las vacantes disponibles?,bolsa_trabajo
+que requisitos de titulacion existen,titulacion
+quiero inscribirme a un gimnasio,fuera_contexto
+Quiero formar parte de la comunidad universitaria.,admisiones
+que necesito para reinscribirme,reinscripciones
+¿Existe un sistema para registrar nuevos aspirantes?,preregistro
+¿Qué opciones tengo para buscar empleo desde la universidad?,bolsa_trabajo
+¿Dónde se explica el procedimiento para ingresar a la UPQ?,admisiones
+¿Qué procedimiento existe para validar materias de otra universidad?,equivalencias
+que promedio necesito para una beca,becas
+necesito credencial para sacar libros,prestamos
+hasta pronto,despedida
+como contacto a la universidad,contacto
+¿Dónde está el formulario para preregistrarme?,preregistro
+"Busco información sobre los planes académicos, ¿en dónde está?",carreras
+¿Qué apoyos ofrece la universidad para la vida estudiantil?,servicios_estudiantiles
+¿Qué hago si pierdo un libro que me prestaron?,prestamos
+olvide mi contraseña del sistema integral,recuperacion_contrasena
+que beneficios tienen los egresados,egresados
+cuando abren convocatoria de posgrado,posgrado
+como consigo un lugar en la upq,admisiones
+¿Cómo puedo saber si un libro está disponible para préstamo?,prestamos
+¿Necesito una credencial para solicitar préstamos?,prestamos
+cuales son sus redes sociales,contacto
+adios,despedida
+donde consulto las convocatorias de becas,becas
+¿Dónde encuentro información sobre universidades asociadas?,movilidad
+¿Dónde encuentro la ubicación y los datos de la institución?,contacto
+¿Dónde publican las convocatorias de posgrado?,posgrado
+¿Hay actividades extracurriculares en la universidad?,servicios_estudiantiles
+¿Qué recursos de consulta ofrece la biblioteca?,biblioteca
+me falta el tramite de titulacion,titulacion
+¿Cómo se realiza la devolución de un libro?,prestamos
+quien gano el mundial,fuera_contexto
+¿A quién puedo acudir para recibir orientación?,servicios_estudiantiles
+donde estan ubicados,contacto
+Quiero conocer la oferta educativa de la universidad.,carreras
+¿Cómo sé qué carrera se ajusta a mis intereses?,carreras
+¿A quién pregunto sobre documentos escolares oficiales?,control_escolar
+¿Cómo puedo consultar el catálogo de libros?,biblioteca
+¿Existen actividades deportivas para estudiantes?,servicios_estudiantiles
+¿La universidad publica vacantes para estudiantes?,bolsa_trabajo
+¿Hay empresas que publiquen vacantes para estudiantes de la UPQ?,bolsa_trabajo
+¿Cómo puedo saber si todavía está abierto el proceso para ingresar?,admisiones
+¿Dónde puedo recibir orientación si tengo una dificultad como alumno?,servicios_estudiantiles
+como ingreso al sistema de egresados,egresados
+¿Puedo consultar revistas académicas en la universidad?,biblioteca
+Necesito orientación sobre mi expediente escolar.,control_escolar
+perdi mi clave,recuperacion_contrasena
+cuales son los dias festivos,calendario_escolar
+hey,saludo
+Quiero información sobre la bolsa de trabajo universitaria.,bolsa_trabajo
+que onda,saludo
+quien se encarga de las becas,becas
+saludos,saludo
+perdi mi beca,becas
+buenas tardes,saludo
+hay pagos en linea,costos_pagos
+¿Cuál es el proceso para extender la fecha de devolución?,prestamos
+que tiempo hace en japon,fuera_contexto
+que ingenieria me conviene estudiar,carreras
+¿Dónde puedo comenzar la captura de información para mi solicitud?,preregistro
+requisitos para reinscribirme,reinscripciones
+"Busco prácticas profesionales o empleo, ¿qué recurso puedo consultar?",bolsa_trabajo
+necesito hacer mi registro inicial,preregistro
+¿Hay oportunidades de movilidad nacional?,movilidad
+¿Cómo puedo hacer llegar una duda a la universidad?,contacto
+como actualizo mi informacion de egresado,egresados
+cual es su correo,contacto
+¿La biblioteca ofrece acceso a libros electrónicos?,biblioteca
+¿Hay algún medio oficial para realizar consultas?,contacto
+no puedo iniciar sesion,recuperacion_contrasena
+"Me cambié de universidad y quiero validar materias, ¿qué hago?",equivalencias
+puedo pagar en el banco,costos_pagos
+¿Quién puede orientarme sobre mi historial de materias?,control_escolar
+donde consulto los servicios de egresados,egresados
+"Necesito consultar el catálogo bibliográfico, ¿dónde lo encuentro?",biblioteca
+¿Qué debo hacer si quiero comenzar una carrera en la UPQ?,admisiones
+puedo solicitar apoyo financiero,becas
+quiero solicitar una beca academica,becas
+¿La universidad cuenta con carreras relacionadas con tecnología?,carreras
+"Quiero pedir prestado un libro, ¿cuál es el procedimiento?",prestamos
+¿Cómo sé si un ejemplar está disponible para préstamo?,prestamos
+¿Cómo puedo enviar una consulta a la UPQ?,contacto
+nos vemos luego,despedida
+como obtengo mi cedula profesional,titulacion
+¿Dónde aparecen los datos de ubicación de la institución?,contacto
+¿La UPQ permite realizar una estancia académica fuera de México?,movilidad
+tienen alguna carrera de programacion,carreras
+como hago el pago,costos_pagos
+como cuidar una planta,fuera_contexto
+hi,saludo
+informacion para antiguos alumnos,egresados
+como solicito una beca,becas
+quien atiende los tramites de titulacion,titulacion
+como genero una ficha de pago,costos_pagos
+cuando entregan los titulos,titulacion
+donde busco libros,biblioteca
+como me doy de baja,control_escolar
+¿Puedo continuar mis estudios después de terminar la ingeniería?,posgrado
+¿Dónde consulto la convocatoria para entrar a la universidad?,admisiones
+Necesito información sobre los préstamos de biblioteca.,prestamos
+quiero irme de intercambio,movilidad
+"Quiero participar en la convocatoria, ¿cómo me registro?",preregistro
+intercambios para alumnos,movilidad
+¿Cómo puedo comprobar que estoy inscrito en la universidad?,control_escolar
+olvide mi contraseña,recuperacion_contrasena
+cuando salimos de vacaciones,calendario_escolar
+hay ceremonia de graduacion,titulacion
+muchas gracias,despedida
+¿La UPQ tiene programas de formación profesional avanzada?,posgrado
+hay libros electronicos,biblioteca
+"Quiero entrar a la UPQ, ¿por dónde comienzo?",admisiones
+como saco una constancia,control_escolar
+como selecciono mis asignaturas,reinscripciones
+¿Dónde consulto la información institucional de la UPQ?,contacto
+tienen especializaciones,posgrado
+cuando terminan las clases,calendario_escolar
+¿La universidad tiene vinculación con empresas?,bolsa_trabajo
+¿Dónde me informan sobre las condiciones de devolución?,prestamos
+¿Qué oficina atiende los trámites escolares de los alumnos?,control_escolar
+quiero conocer el proceso de titulacion,titulacion
+¿Cómo puedo conocer las oportunidades profesionales?,bolsa_trabajo
+"Me interesa estudiar aquí, ¿cómo inicio el proceso?",admisiones
+necesito mi referencia de pago,costos_pagos
+cuanto cuesta un coche,fuera_contexto
+donde veo el directorio,contacto
+quiero estudiar un doctorado,posgrado
+quiero inscribirme al siguiente cuatrimestre,reinscripciones
+¿Qué alternativas académicas existen para los egresados?,posgrado
+cuantos dias me prestan un libro,prestamos
+¿Cómo puedo corregir un dato de mi expediente escolar?,control_escolar
+tienen carrera de sistemas,carreras
+¿Tienen alguna carrera relacionada con tecnología?,carreras
+¿Puedo hacer el preregistro desde mi computadora?,preregistro
+¿La UPQ cuenta con bolsa de trabajo?,bolsa_trabajo
+¿Puedo estudiar dentro de las instalaciones de la biblioteca?,biblioteca
+¿Qué sitio debo utilizar para registrarme?,preregistro
+como me registro como egresado,egresados
+¿Cómo puedo solicitar información por internet?,contacto
+donde me preregistro,preregistro
+¿Cómo renuevo el préstamo de un libro?,prestamos
+¿Puedo revisar de qué trata cada programa educativo?,carreras
+¿Dónde pregunto por actividades deportivas y culturales?,servicios_estudiantiles
+cuando son las reinscripciones,reinscripciones
+¿Cómo solicito la renovación de un préstamo?,prestamos
+quiero participar en actividades,servicios_estudiantiles
+donde esta el formulario de ingreso,preregistro
+¿Dónde puedo pedir ayuda para encontrar un libro?,biblioteca
+Quiero cambiarme a la UPQ desde otra institución.,equivalencias
+¿Cómo contacto a la Universidad Politécnica de Querétaro?,contacto
+cuanto debo de colegiatura,costos_pagos
+¿Cómo puedo buscar un libro en la biblioteca?,biblioteca
+como instalar minecraft,fuera_contexto
+vengo de otra universidad,equivalencias
+¿Puedo continuar mi carrera si vengo de otra universidad?,equivalencias
+¿Dónde puedo revisar el proceso de ingreso?,admisiones
+¿Dónde puedo preguntar sobre la renovación de libros?,prestamos
+¿Qué carreras puedo estudiar en la UPQ?,carreras
+no encuentro el preregistro,preregistro
+¿Qué necesito para solicitar un préstamo bibliotecario?,prestamos
+¿Dónde puedo consultar los servicios para alumnos?,servicios_estudiantiles
+¿Hay convenios con empresas para contratar egresados?,bolsa_trabajo
+¿Qué programas de ingeniería están disponibles?,carreras
+¿Qué opciones de formación de posgrado puedo consultar?,posgrado
+donde veo el calendario escolar,calendario_escolar
+calendario academico de la upq,calendario_escolar
+¿Dónde puedo consultar el objetivo de cada programa académico?,carreras
+que documentos piden para titularse,titulacion
+¿En qué parte de la página se anuncia el ingreso de nuevos alumnos?,admisiones
+hay suspension de clases,calendario_escolar
+"Busco el teléfono o correo institucional, ¿en qué página aparece?",contacto
+¿Dónde encuentro los datos generales de la UPQ?,contacto
+123456,fuera_contexto
+¿Hay un portal específico para el preregistro de la UPQ?,preregistro
+¿Dónde puedo consultar ofertas de empleo para egresados?,bolsa_trabajo
+¿Cómo puedo solicitar una constancia de estudios?,control_escolar
+a que hora abre la biblio,biblioteca
+donde consulto las fechas escolares,calendario_escolar
+¿Dónde se tramita una baja académica?,control_escolar
+ya termine la carrera y quiero titularme,titulacion
+cuando abren convocatoria,admisiones
+¿La universidad tiene convenios con otras instituciones?,movilidad
+me puedo llevar un libro a casa,prestamos
+¿Qué identificación necesito para sacar libros?,prestamos
+Estoy interesado en estudiar en la Politécnica de Querétaro.,admisiones
+bye,despedida
+donde encuentro libros de sistemas,biblioteca
+¿La UPQ cuenta con estudios de posgrado?,posgrado
+¿Dónde puedo solicitar orientación para buscar trabajo?,bolsa_trabajo
+¿Dónde puedo comenzar mi inscripción como aspirante?,preregistro
+quiero ver los mapas curriculares,carreras
+¿Dónde puedo pedir orientación sobre mi vida universitaria?,servicios_estudiantiles
+¿Cuál es el sitio oficial de la Universidad Politécnica de Querétaro?,contacto
+¿Dónde reviso el horario de atención de la biblioteca?,biblioteca
+Quiero conocer los programas de estudios avanzados.,posgrado
+"Quiero participar en un intercambio académico, ¿dónde pregunto?",movilidad
+como saco un libro,prestamos
+¿Hay programas para tomar materias en una institución diferente?,movilidad
+¿Qué tengo que hacer para convertirme en estudiante de nuevo ingreso?,admisiones
+¿Cómo se lleva a cabo la selección de aspirantes?,admisiones
+¿Cómo pregunto si mi historial académico puede ser reconocido?,equivalencias
+busco trabajo de programador,bolsa_trabajo
+¿Cómo consulto mis préstamos activos de biblioteca?,prestamos
+¿Qué plataforma utiliza la universidad para el registro de aspirantes?,preregistro
+¿Dónde puedo consultar mi situación académica?,control_escolar
+como recupero mi contraseña de facebook,fuera_contexto
+donde consulto mis adeudos,costos_pagos
+ya termine la prepa y quiero entrar,admisiones
+cuanto cuesta una casa,fuera_contexto
+cuantas carreras ofrecen,carreras
+¿La universidad publica una convocatoria de admisión cada periodo?,admisiones
+cuantos libros puedo sacar,prestamos
+horario de la biblioteca,biblioteca
+no aparecen mis materias para inscribir,reinscripciones
+¿Existen programas de bienestar estudiantil?,servicios_estudiantiles
+hasta mañana,despedida
+necesito mi titulo profesional,titulacion
+quiero entrar a la uni,admisiones
+se me paso la reinscripcion,reinscripciones
+cuanto dura cada carrera,carreras
+¿Qué opciones hay para estudiar comercio internacional?,carreras
+como entro a la upq,admisiones
+puedo estudiar en la biblio,biblioteca
+hay seguimiento de egresados,egresados
+¿Cómo puedo participar en la selección de aspirantes?,admisiones
+"Quiero registrarme como aspirante, ¿dónde lo hago?",preregistro
+"Quiero transferir créditos de otra escuela, ¿qué trámite debo revisar?",equivalencias
+¿Cómo puedo localizar la página principal de la universidad?,contacto
+¿Dónde se encuentra el departamento de servicios escolares?,control_escolar
+¿Cuál es el primer paso para registrar mis datos como aspirante?,preregistro
+¿Hay talleres para los estudiantes?,servicios_estudiantiles
+¿Puedo solicitar varios libros en préstamo?,prestamos
+que celular me recomiendas,fuera_contexto
+¿Cómo puedo solicitar documentos de mi trayectoria académica?,control_escolar
+como hago mi registro de aspirante,preregistro
+Me gustaría estudiar temporalmente en otra universidad.,movilidad
+hola asistente,saludo
+¿Qué pasa con las materias que aprobé antes de entrar a la UPQ?,equivalencias
+mi cuenta esta bloqueada,recuperacion_contrasena
+¿Qué servicios ofrece la biblioteca universitaria?,biblioteca
+donde cambio mi contraseña,recuperacion_contrasena
+¿Con quién puedo comunicarme para conocer los posgrados?,posgrado
+¿Qué materiales de estudio puedo consultar en biblioteca?,biblioteca
+¿Dónde encuentro información sobre maestrías?,posgrado
+¿Dónde están publicados los canales oficiales de contacto?,contacto
+¿Qué alternativas existen para seguir estudiando después de titularme?,posgrado
+¿Puedo recibir orientación para una entrevista de trabajo?,bolsa_trabajo
+¿En qué sitio puedo consultar noticias y avisos institucionales?,contacto
+¿La universidad cuenta con una biblioteca?,biblioteca
+hay becas,becas
+¿En qué página hago mi preregistro?,preregistro
+como inicio mi tramite de titulacion,titulacion
+¿Cómo funciona el reconocimiento de asignaturas?,equivalencias
+¿Puedo estudiar temporalmente en otra universidad?,movilidad
+¿Cómo accedo al sistema donde se registran los aspirantes?,preregistro
+¿La UPQ publica ofertas de empleo para sus egresados?,bolsa_trabajo
+¿Puedo realizar un intercambio académico?,movilidad
